@@ -53,29 +53,6 @@ API Gateway + Lambda + DynamoDB
 
 ---
 
-## 📊 GitHub Stats (Auto-Updating)
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=hassanelsherifx&show_icons=true&theme=tokyonight" height="165">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hassanelsherifx&layout=compact&theme=tokyonight" height="165">
-</p>
-
----
-
-## 🚀 Contributions & Streak
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=hassanelsherifx&theme=tokyonight" />
-</p>
-
----
-
-## 🏆 GitHub Trophies
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=hassanelsherifx&theme=dracula&column=7" />
-</p>
-
----
-
 ## 📫 Connect With Me  
 📧 Email: **hassanelsherif73x@gmail.com**  
 🔗 LinkedIn: **linkedin.com/in/hassanelsherifx**  
